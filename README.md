@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm Leonardo 👋
 
-<!--
-**leonardocarreras/leonardocarreras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher and software engineer at RWTH Aachen University,
+working on simulation software for power systems and real-time systems.
 
-Here are some ideas to get you started:
+## Main work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[DPsim](https://github.com/sogno-platform/dpsim)** — open-source
+  C++ power systems simulator, part of LF Energy's SOGNO project.
+  Main maintainer and top contributor by commit count.
+
+- **[VILLASnode](https://github.com/VILLASframework/node)** —
+  contributor to an open-source real-time multi-protocol gateway
+  for co-simulation interfaces.
+
+## Other projects
+
+- **[ayudapy](https://github.com/leocarreras/ayudapy)** —
+  contributor to a humanitarian Django platform presented
+  at DjangoCon US 2022.
+
+## Stack
+
+C++ · Python · Linux · Docker · Kubernetes · CMake · CI/CD · GitLab CI
+
+## Find me
+
+- [LinkedIn](https://linkedin.com/in/leocarreras)
+- Personal GitHub: [@leocarreras](https://github.com/leocarreras)
+- ORCID: [0000-0002-9033-1051](https://orcid.org/0000-0002-9033-1051)
